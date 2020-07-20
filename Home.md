@@ -4,6 +4,8 @@ Welcome to the BChannel wiki!
 MySQL, PHP, composerをインストールしておく
 ``` init.sh
 git clone https://github.com/Yui-Tanaka-0804/BChannel.git
+cd BChannel
+composer install
 ```
 
 # 起動手順
