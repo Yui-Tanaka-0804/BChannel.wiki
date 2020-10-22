@@ -19,11 +19,6 @@ $ sudo mysql
 mysql> create database bot_channel;
 ```
 
-### Rootユーザーでデータベースを触らせたくない場合
-～ここから～
-
-***
-
 #### mysqlに新規ユーザーを作成
 ``` sql
 mysql> create user bot_channel@localhost identified by '任意のパスワード';
@@ -39,9 +34,6 @@ DB_USERNAME=bot_channel
 DB_PASSWORD=任意のパスワード
 ```
 
-***
-
-～ここまで～
 ```
 mysql> exit
 
