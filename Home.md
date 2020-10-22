@@ -1,10 +1,10 @@
 Welcome to the BChannel wiki!
 
-## 動作確認時のバージョン
+## 環境構築の手順
+
+### 動作確認時のバージョン
 * laravel -> v6.16.0
 * mysql -> v8.0.21
-
-## 環境構築の手順
 
 ``` bash
 $ git clone https://github.com/Yui-Tanaka-0804/BChannel.git
