@@ -1,8 +1,7 @@
 Welcome to the BChannel wiki!
 
 ## 環境構築の手順
-
-### 動作確認時のバージョン
+動作確認時のバージョン
 * laravel -> v6.16.0
 * mysql -> v8.0.21
 
@@ -51,7 +50,7 @@ $ php artisan key:generate
 $ php artisan migrate
 ```
 
-# 起動手順
+### 起動手順
 コマンドプロンプトが２つ必要（コマンドの最後に`&`をつけてバックで動かしても可）
 ``` bash
 sudo service mysql start 
@@ -60,3 +59,7 @@ php artisan queue:work
 ``` bash
 php artisan serve
 ```
+
+### 管理者ユーザーについて
+`php artisan db:seed`をたたくと自動で管理者ユーザーが生成されるようにしてあります
+メールアドレスがランダム生成なので、ログインする際はDBを直接覗きにいって確認する必要があります
