@@ -1,7 +1,7 @@
 Welcome to the BChannel wiki!
 
 ## 環境構築の手順
-動作確認時のバージョン
+### 動作確認時のバージョン
 * laravel -> v6.16.0
 * mysql -> v8.0.21
 
@@ -11,32 +11,28 @@ $ cp .env.example .env
 # 環境に合わせて.env内の項目は調整してください（特にDB名やユーザ名） 
 ```
 
-・データベースを作成
+### DB等のセッティング
 ``` bash
 $ sudo apt update && sudo apt upgrade
 $ sudo apt -y install php composer mysql php-bcmath php-cli php-json php-mbstring php-xml php-mysql
+
 $ sudo mysql
 mysql> create database bot_channel;
+mysql> create user 任意のユーザー名@localhost identified by '任意のパスワード';
+mysql> grant all on bot_channel.* to ユーザー名@localhost;
+mysql> exit
 ```
 
-#### mysqlに新規ユーザーを作成
-``` sql
-mysql> create user bot_channel@localhost identified by '任意のパスワード';
-mysql> grant all on bot_channel.* to bot_channel@localhost;
-```
-
-#### ./.envの書き換え
+### ./.envの書き換え
 ```
 DB_USERNAME=root
 DB_PASSWORD=
 ↓
-DB_USERNAME=bot_channel
+DB_USERNAME=ユーザー名
 DB_PASSWORD=任意のパスワード
 ```
 
 ```
-mysql> exit
-
 $ composer install
 $ php artisan key:generate
 $ php artisan migrate --seed
